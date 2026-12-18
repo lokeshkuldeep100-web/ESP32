@@ -51,14 +51,17 @@ ESP32/
 
 Manufacturing Files
 
-All manufacturing files are available in the "manufacturing" folder.
+Manufacturing Files
 
-You can download these files directly:
+All manufacturing files are available for download below.
 
-- "Gerber Files (ZIP)" (manufacturing/Gerber_ESP32-BOARD_PCB_ESP32-BOARD_2026-11-05.zip)
-- "Bill of Materials (BOM CSV)" (manufacturing/BOM.csv)
-- "BOM Documentation" (manufacturing/BOM.md)
-- "Pick and Place (CPL CSV)" (manufacturing/PickAndPlace_PCB_ESP32-BOARD_2026-11-05.csv)
+- "Download Gerber Manufacturing Files (ZIP)" (https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/manufacturing/Gerber_ESP32-BOARD_PCB_ESP32-BOARD_2026-11-05.zip)
+
+- "Download Bill of Materials (BOM.csv)" (https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/manufacturing/BOM.csv)
+
+- "Download BOM Documentation (BOM.md)" (https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/manufacturing/BOM.md)
+
+- "Download Pick and Place File (CSV)" (https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/manufacturing/PickAndPlace_PCB_ESP32-BOARD_2026-11-05.csv)
 
 What are these files used for?
 
