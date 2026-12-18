@@ -25,6 +25,9 @@ PCB Design
 -> 3d design
 ![ESP32 PCB 3d](images/3d%20esp32.png)
 
+-> schematic design
+![ESP32 PCB 3d](images/esp33.png)
+
 Project Files
 
 The repository is organized as follows:
