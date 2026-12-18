@@ -85,9 +85,9 @@ Original Source Files
 
 The original design files are available for download below.
 
-- "Download PCB Design Source (JSON)" (https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/source%20file/PCB_PCB_ESP32-BOARD_2026-11-18.json)
+- [Download PCB Design Source (JSON)](https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/source%20file/PCB_PCB_ESP32-BOARD_2026-11-18.json?download=1)
 
-- "Download Schematic Source (JSON)" (https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/source%20file/SCH_ESP32-BOARD_2026-11-18.json)
+- [Download Schematic Source (JSON)](https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/source%20file/SCH_ESP32-BOARD_2026-11-18.json?download=1)
 
 These files can be downloaded and imported into EasyEDA.
 
