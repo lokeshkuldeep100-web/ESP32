@@ -1,4 +1,4 @@
-ESP32 Board PCB
+## ESP32 Board PCB
 
 This is my ESP32 Board PCB project, designed using EasyEDA Pro.
 
@@ -6,7 +6,7 @@ I made this board to work with the ESP32 module. It includes a USB port for conn
 
 The main idea behind this project is to create a custom PCB that is easy to understand, modify and use for learning and development.
 
-PCB Features
+## PCB Features
 
 - USB port for computer connection.
 - GPIO pins for external connections.
@@ -16,7 +16,7 @@ PCB Features
 - Schematic and PCB design files included.
 - Manufacturing files available for PCB fabrication.
 
-PCB Design
+## PCB Design
 
 -> PCB Layout
 
@@ -29,7 +29,7 @@ PCB Design
 
 [View ESP32 Schematic (PDF)](./images/Schematic.pdf)
 
-Project Files
+## Project Files
 
 The repository is organized as follows:
 
@@ -53,9 +53,8 @@ ESP32/
 │
 └── README.md
 
-Manufacturing Files
+## Manufacturing Files
 
-Manufacturing Files
 
 All manufacturing files are available for download below.
 
@@ -67,7 +66,7 @@ All manufacturing files are available for download below.
 
 - "Download Pick and Place File (CSV)" (https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/manufacturing/PickAndPlace_PCB_ESP32-BOARD_2026-11-05.csv)
 
-What are these files used for?
+## What are these files used for?
 
 1. Gerber Files
 
@@ -85,7 +84,7 @@ The Pick and Place file provides component placement information for automated P
 
 The BOM Markdown file provides additional component information in a readable format.
 
-Original Source Files
+## Original Source Files
 
 The original design files are available for download below.
 
@@ -95,7 +94,7 @@ The original design files are available for download below.
 
 These files can be downloaded and imported into EasyEDA.
 
-You can use them to:
+## You can use them to:
 
 - View the original PCB layout.
 - Understand circuit connections.
@@ -103,7 +102,7 @@ You can use them to:
 - Modify the design according to your requirements.
 - Create your own version of the board.
 
-How to Open the Project
+## How to Open the Project
 
 To open the original design:
 
@@ -116,7 +115,7 @@ To open the original design:
 
 You can use EasyEDA Pro to explore and modify the design.
 
-How to Manufacture the PCB
+## How to Manufacture the PCB
 
 If you want to manufacture this board, follow these steps:
 
@@ -129,7 +128,7 @@ If you want to manufacture this board, follow these steps:
 
 Important: Always verify that the Gerber, BOM and Pick and Place files match the same final PCB revision before manufacturing.
 
-PCB Design Video
+## PCB Design Video
 
 Here are the videos showing the PCB design process:
 
@@ -137,12 +136,12 @@ Here are the videos showing the PCB design process:
 
 "PCB Design Process Video 2" (https://cdn.hackclub.com/01a1d08f-d2ad-721d-ab4f-6fc8f06b153c/video.mp4)
 
-Tools Used
+## Tools Used
 
 - EasyEDA Pro
 - LCSC Component Library
 
-Open Source Project
+## Open Source Project
 
 This project is shared so that other students, developers and electronics enthusiasts can explore the design and learn from it.
 
@@ -156,7 +155,7 @@ You are welcome to:
 
 If you make improvements or find any issues, feel free to contribute by sharing your suggestions.
 
-AI Disclosure
+## AI Disclosure
 
 I used AI a little bit to solve some errors and fix problems during development.
 
