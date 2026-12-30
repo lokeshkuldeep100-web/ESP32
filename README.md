@@ -29,29 +29,6 @@ The main idea behind this project is to create a custom PCB that is easy to unde
 
 [View ESP32 Schematic (PDF)](./images/Schematic.pdf)
 
-## Project Files
-
-The repository is organized as follows:
-
-ESP32/
-│
-├── images/
-│   ├── 3d esp32.png
-│   └── design esp32.png
-│
-├── esp33.pdf
-│
-├── manufacturing/
-│   ├── BOM.csv
-│   ├── BOM.md
-│   ├── Gerber_ESP32-BOARD_PCB_ESP32-BOARD_2026-11-05.zip
-│   └── PickAndPlace_PCB_ESP32-BOARD_2026-11-05.csv
-│
-├── source file/
-│   ├── PCB_PCB_ESP32-BOARD_2026-11-18.json
-│   └── SCH_ESP32-BOARD_2026-11-18.json
-│
-└── README.md
 
 ## Manufacturing Files
 
