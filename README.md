@@ -132,11 +132,11 @@ You are welcome to:
 
 If you make improvements or find any issues, feel free to contribute by sharing your suggestions.
 
-## AI Disclosure
 
-I used AI a little bit to solve some errors and fix problems during development.
 
-The project was designed and developed by me. I did the main work myself and used AI only for small help when needed.
+
+Note: Please verify the source files and manufacturing outputs in EasyEDA and with your fabrication service before manufacturing. This README documents the files present in the repository; it does not claim that the design has been independently tested or manufactured.
+
 
 ---
 
