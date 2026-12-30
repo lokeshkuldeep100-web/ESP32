@@ -63,7 +63,7 @@ All manufacturing files are available for download below.
 
 - "Download Bill of Materials (BOM.csv)" (https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/manufacturing/BOM.csv)
 
-- "Download BOM Documentation (BOM.md)" (https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/manufacturing/BOM.md)
+
 
 - "Download Pick and Place File (CSV)" (https://github.com/lokeshkuldeep100-web/ESP32/raw/refs/heads/main/manufacturing/PickAndPlace_PCB_ESP32-BOARD_2026-11-05.csv)
 
